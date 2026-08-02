@@ -1,7 +1,7 @@
 {
   "name": "icm-architect",
   "version": "1.0.0",
-  "description": "Design any process, idea, or problem into an ICM (Interpretable Context Methodology) workspace — folder structure as agent architecture. Vendors the icm-architect skill from RinDig/icm-architect.",
+  "description": "Unofficial installer for RinDig/icm-architect. Design any process, idea, or problem into an ICM (Interpretable Context Methodology) workspace — folder structure as agent architecture. Vendors the icm-architect skill from RinDig/icm-architect; not affiliated with or endorsed by the original author.",
   "author": {
     "name": "jsbuissnet",
     "url": "https://github.com/jsbuissnet"

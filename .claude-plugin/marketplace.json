@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "icm-architect-plugin",
-  "description": "Marketplace for the icm-architect plugin — installs the ICM Architect skill (github.com/RinDig/icm-architect) without cloning it by hand.",
+  "description": "Unofficial marketplace for the icm-architect plugin — installs the ICM Architect skill (github.com/RinDig/icm-architect) without cloning it by hand. Not affiliated with or endorsed by the original author.",
   "owner": {
     "name": "jsbuissnet",
     "url": "https://github.com/jsbuissnet"
@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "icm-architect",
-      "description": "Design any process, idea, or problem into an ICM workspace.",
+      "description": "Unofficial installer for RinDig/icm-architect. Design any process, idea, or problem into an ICM workspace.",
       "source": "./",
       "category": "productivity"
     }
