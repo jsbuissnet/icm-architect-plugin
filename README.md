@@ -1,18 +1,18 @@
 # icm-architect-plugin
 
-Claude Code plugin wrapper for the [icm-architect](https://github.com/RinDig/icm-architect)
-skill. Installs the skill through the plugin system — no manual clone.
+Installable Claude Code plugin wrapper for [RinDig/icm-architect](https://github.com/RinDig/icm-architect).
+
+All credit for the skill itself — design, docs, templates — goes to
+[RinDig](https://github.com/RinDig). This repo does not reimplement or fork
+it; it exists only to make `icm-architect` installable via the Claude Code
+plugin system instead of a manual clone. For what the skill does and how to
+use it, read the [upstream README](https://github.com/RinDig/icm-architect#readme)
+and [SKILL.md](https://github.com/RinDig/icm-architect/blob/main/SKILL.md).
 
 ## Install
 
     claude plugin marketplace add jsbuissnet/icm-architect-plugin
     claude plugin install icm-architect
-
-## What you get
-
-The `icm-architect` skill as published upstream. See
-[RinDig/icm-architect](https://github.com/RinDig/icm-architect) for what it
-does and how to use it.
 
 ## Updating the vendored skill
 
