@@ -48,7 +48,7 @@ trap 'rm -rf "${tarball_dir}"' EXIT
 gh api "repos/${REPO}/tarball/${commit_sha}" > "${tarball_dir}/skill.tar.gz"
 tar -xzf "${tarball_dir}/skill.tar.gz" -C "${tarball_dir}"
 
-extracted_dir="$(find "${tarball_dir}" -maxdepth 1 -type d -name "${REPO#*/}-*")"
+extracted_dir="$(find "${tarball_dir}" -maxdepth 1 -type d -name "${REPO/\//-}-*")"
 if [ -z "${extracted_dir}" ]; then
   echo "sync-skill: could not find extracted ${REPO} directory in tarball" >&2
   exit 1
