@@ -44,6 +44,11 @@ To pull the latest upstream version:
     git add skills/icm-architect
     git commit -m "Sync icm-architect skill to latest upstream"
 
+To see what changed between versions, use GitHub's compare view on the tags,
+e.g. `https://github.com/jsbuissnet/icm-architect-plugin/compare/v1.0.0...v1.1.0`.
+Each tag message names the upstream commits it spans, so the same view works on
+[RinDig/icm-architect](https://github.com/RinDig/icm-architect).
+
 ## License
 
 The plugin wrapper (manifests, scripts) is MIT licensed — see `LICENSE`.
